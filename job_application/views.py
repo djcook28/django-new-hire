@@ -35,7 +35,7 @@ def index(request):
             email_message = EmailMessage(email_subject, email_body, to=[email])
             email_message.send()
 
-    def about(request):
-        return render(request, "about.html")
-
     return render(request,"index.html")
+
+def about(request):
+    return render(request, "about.html")
